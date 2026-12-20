@@ -1,4 +1,4 @@
-"""Kit Hover (INEMA) — linha de comando, só biblioteca padrão do Python. Não roda nada do app.
+"""Kit Hover (ARCKHÉ AI) — linha de comando, só biblioteca padrão do Python. Não roda nada do app.
 
   python3 -m kit comparar [--sistema mac|windows|linux] [--assinatura codex|claude] [--quero voz_duplex,mcp,...] [--sem-api] [--tabela]
   python3 -m kit montar [--assinatura codex|claude] [--google] [--fish] [--firecrawl] [--local] [--privado]
@@ -95,7 +95,7 @@ def _raiox(a):
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog="python3 -m kit", description="Kit Hover (INEMA)")
+    p = argparse.ArgumentParser(prog="python3 -m kit", description="Kit Hover (ARCKHÉ AI)")
     s = p.add_subparsers(dest="cmd", required=True)
     c = s.add_parser("comparar", help="Hover × Skydive × outros abertos")
     c.add_argument("--sistema", default="mac")

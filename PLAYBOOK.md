@@ -41,7 +41,7 @@ hover/
 
 ```text
 Crie a pasta hover/ com um kit em Python 3 só com a biblioteca padrão. Não instale nem rode o app analisado.
-1) Baixe github.com/inematds/hover e leia ANALISE.md e COMPARACAO.md: são os dados.
+1) Baixe github.com/linnoff88-dev/arckhe-hover e leia ANALISE.md e COMPARACAO.md: são os dados.
 2) Escreva kit/comparar.py (os 7 projetos como dicionários com as mesmas chaves e a função comparar(sistema,
    assinatura, quero, sem_api)), kit/montar.py (5 camadas, regras por assinatura/chaves/privado), kit/portao.py
    (5 perguntas: alvo, risco, injeção, passo anterior, janela; BLOQUEAR vence; YOLO só pula risco de pedido seu;

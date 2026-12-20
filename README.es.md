@@ -1,6 +1,6 @@
-# Hover: el Jarvis de código abierto que hace lo mismo que Skydive (kit gratis de INEMA)
+# Hover: el Jarvis de código abierto que hace lo mismo que Skydive (kit gratis de ARCKHÉ AI)
 
-[![Hover: el Jarvis de código abierto que hace lo mismo que Skydive](guia/assets/banner-es.jpg)](https://inematds.github.io/hover/guia/es/)
+[![Hover: el Jarvis de código abierto que hace lo mismo que Skydive](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hover/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -34,14 +34,14 @@ Este repositorio incluye:
 
 ## 📖 Guía de uso
 
-Guía completa: **https://inematds.github.io/hover/guia/es/**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-hover/guia/es/**
 
 Construir desde cero: [PLAYBOOK.md](PLAYBOOK.md)
 
 ## Solicitud para pegar en tu IA
 
 ```text
-Lee el repositorio https://github.com/inematds/hover (el README, el ANALISE.md, el COMPARACAO.md y la carpeta kit).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-hover (el README, el ANALISE.md, el COMPARACAO.md y la carpeta kit).
 Explícame en términos sencillos qué hace Hover, cómo decide cada clic, qué datos salen de mi computadora,
 cuánto cuesta y qué riesgos tiene. No instales nada sin mi permiso. Primero pregúntame qué computadora uso (Mac,
 Windows o Linux), si tengo una suscripción a ChatGPT o a Claude, si acepto pagar por una API y si quiero que nada
@@ -91,7 +91,7 @@ activado de forma predeterminada y una extensión de navegador que busca texto o
 
 | # | Paso | Comando / qué sucede | Quién |
 |---|---|---|---|
-| 1 | Descargar | `git clone https://github.com/inematds/hover && cd hover` | 🤖 |
+| 1 | Descargar | `git clone https://github.com/linnoff88-dev/arckhe-hover && cd hover` | 🤖 |
 | 2 | Probar el kit | `python3 -m unittest discover -s tests -t .` → `Ran 66 tests … OK` | ⚙️ |
 | 3 | Leer el análisis | [ANALISE.md](ANALISE.md): clics, mecanismos de seguridad, qué datos salen y riesgos | 🧠 |
 | 4 | Comparar | `python3 -m kit comparar --sistema mac --assinatura claude` (o `--sistema linux`, `--quero voz_local,mcp`) | ⚙️ |
@@ -122,7 +122,7 @@ Hover no tiene un instalador listo para usar. Debes compilar el código de la ca
 2. Instala Node.js 24+ (desde el sitio de Node o con `brew install node`) y Rust (`curl https://sh.rustup.rs -sSf | sh`).
 3. Descarga y ejecuta el código:
    ```sh
-   git clone https://github.com/inematds/hover && cd hover/app
+   git clone https://github.com/linnoff88-dev/arckhe-hover && cd hover/app
    npm ci --ignore-scripts --no-audit --no-fund
    npm run dev
    ```
@@ -135,7 +135,7 @@ Hover no tiene un instalador listo para usar. Debes compilar el código de la ca
 2. Instala Node.js 24+ y Rust (`rustup-init.exe` del sitio de Rust).
 3. Ejecuta estos comandos en PowerShell:
    ```powershell
-   git clone https://github.com/inematds/hover; cd hover\app
+   git clone https://github.com/linnoff88-dev/arckhe-hover; cd hover\app
    npm ci --ignore-scripts --no-audit --no-fund
    npm run dev
    ```
@@ -236,7 +236,7 @@ a Internet.
 Solo necesitas **Python 3.10+**. El kit no tiene dependencias ni descarga nada.
 
 ```bash
-git clone https://github.com/inematds/hover && cd hover
+git clone https://github.com/linnoff88-dev/arckhe-hover && cd hover
 python3 -m unittest discover -s tests -t .
 python3 -m kit comparar --tabela
 python3 -m kit montar --assinatura codex
@@ -269,5 +269,5 @@ hover/
 
 ## Licencia
 
-Kit, análisis y guía: MIT (INEMA). La carpeta `app/` se rige por su propia licencia MIT, con el aviso de copyright original
+Kit, análisis y guía: MIT (ARCKHÉ AI). La carpeta `app/` se rige por su propia licencia MIT, con el aviso de copyright original
 en [app/LICENSE](app/LICENSE).

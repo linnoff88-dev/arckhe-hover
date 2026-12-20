@@ -234,7 +234,7 @@ Hover was built and filmed on a Mac. The [verification log](docs/VERIFICATION.md
 | Voice | Works on the author's Mac. Not re-verified at a microphone for this release | Not verified | Not verified |
 | Saved keys | Keychain | Credential Manager | Environment or `~/.env` only |
 
-If you are on Windows, expect rough edges and please [report what you find](https://github.com/promptadvisers/hover/issues). If you are on Linux, read [docs/LINUX.md](docs/LINUX.md) first.
+If you are on Windows, expect rough edges and please [report what you find](https://github.com/promptadvisers/arckhe-hover/issues). If you are on Linux, read [docs/LINUX.md](docs/LINUX.md) first.
 
 ## Notes on the demos
 

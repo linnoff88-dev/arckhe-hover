@@ -20,7 +20,7 @@ PROJETOS = {
         "fraco": "caro, fechado, sem memória do que já fez",
     },
     "hover": {
-        "nome": "Hover", "repo": "github.com/inematds/hover (cópia de promptadvisers/hover)", "aberto": True,
+        "nome": "Hover", "repo": "github.com/linnoff88-dev/arckhe-hover (cópia de promptadvisers/hover)", "aberto": True,
         "licenca": "MIT",
         "plataformas": {"mac": "sim (macOS 14+)", "windows": "experimental, nunca rodou num desktop real",
                         "linux": "não clica (só abre o app)"},
